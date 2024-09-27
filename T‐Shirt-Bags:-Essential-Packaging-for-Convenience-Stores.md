@@ -24,7 +24,7 @@ T-shirt bags are a cost-effective packaging option. They are generally less expe
 
 T-shirt bags can be customized with the store's logo or branding. This creates a marketing opportunity that extends beyond the store's walls. When customers carry their t-shirt bags, they effectively promote the convenience store wherever they go. Custom designs can make a store more memorable and help attract new customers.
 
-[t-shirt bag](https://elementssupply.com/cdn/shop/collections/t-shirt_bag_1_771352b6-47e1-4313-9624-db0d78b4c2e3_400x.webp?v=1682033030)
+![t-shirt bag](https://elementssupply.com/cdn/shop/collections/t-shirt_bag_1_771352b6-47e1-4313-9624-db0d78b4c2e3_400x.webp?v=1682033030)
 
 ### How T-Shirt Bags Support Store Operations
 
